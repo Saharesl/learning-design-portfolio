@@ -4,14 +4,22 @@ My focus was the learning strategy and design for a collection of 92 module file
 
 ## A walkthrough of the pediatric sequence
 
-| Activity | What the learner does | Design rationale |
-| --- | --- | --- |
-| Explore an image | Selects among four hotspots to open the material attached to each point. | Learners control which detail to explore and can return to a point they want to review. |
-| Recognize terms in a story | Watches an interactive video with two embedded word-marking activities. | The story provides context for the vocabulary. Selecting words gives the learner a specific task while watching. |
-| Match a term to its meaning | Works through four questions. The first describes a childhood illness and asks the learner to choose the matching term. | A definition gives the learner a different cue and asks them to distinguish among plausible terms. |
+### Explore a term
 
-## What this example shows
+![Four terminology cards with purple hotspot buttons](../assets/hotspot.jpg)
 
-The same subject supports three different kinds of practice. The hotspots give learners control over what they explore. The video narrows their attention to words in context. The final questions ask them to make a choice from a description alone. Looking at those actions in sequence makes the design easier to evaluate than a list of module titles.
+Each purple plus opens a short video about the term on its card. Learners choose which term to explore first and can revisit it before moving on.
+
+### Find a term in the story
+
+![Word-marking activity with the word Measles selected in a sentence](../assets/words.jpg)
+
+The story video includes two word-marking exercises. This close-up shows the second exercise with “Measles” selected. The learner picks the term out of a sentence and can check that choice.
+
+### Match the definition to a term
+
+![First multiple-choice question with Measles selected from four terms](../assets/check.jpg)
+
+The first of four questions changes the cue. The learner reads a description and chooses which term it fits. Here the learner has selected an answer and can use **Check** for feedback.
 
 [Back to the portfolio](../README.md)
