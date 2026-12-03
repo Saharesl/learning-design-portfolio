@@ -7,3 +7,5 @@ I design learning for adults who bring experience to a course and have limited t
 [![Four pediatric terminology cards, each with a hotspot to open a short video](assets/hotspot.jpg)](case-studies/voyce-medical-terminology.md)
 
 [Voyce medical terminology modules](case-studies/voyce-medical-terminology.md) — Explore the pediatric sequence in screenshots, then see how the same adult education principles shaped practice across 11 medical specialties.
+
+Featured walkthroughs: [Pediatrics](case-studies/voyce-medical-terminology.md#pediatrics--follow-one-term-through-three-activities) · [Cardiology](case-studies/voyce-medical-terminology.md#cardiology) · [Obstetrics and gynecology](case-studies/voyce-medical-terminology.md#obstetrics-and-gynecology)

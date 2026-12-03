@@ -38,11 +38,19 @@ The first of four questions changes the cue. The learner reads a description and
 
 ### Cardiology
 
-The medication exercise asks learners to pair generic and brand names, including atorvastatin calcium and Lipitor. Dragging a name into place makes the two-name problem concrete. An interpreter who already knows one name has a starting point for learning the other.
+An interpreter might know a medication by its brand name and hear the generic name on an assignment. I used that moment of recognition as the starting point for practice. The learner sees *atorvastatin calcium* and chooses *Lipitor* from a word bank. Someone who already knows the pair can move on. Someone who hesitates has a specific name to revisit after checking their answers.
+
+![Cardiology exercise with generic medication names on the left, draggable answers on the right and a Check button below](../assets/cardiology.jpg)
+
+The next activity brings the same pair back with a different task. This time both English names are visible, and the interpreter enters a translation in each language they work in. Making a match offers an approachable first step. Supplying their own wording draws on professional experience and brings the exercise closer to the work.
 
 ### Obstetrics and gynecology
 
-Audio-supported dialog cards introduce terms such as *contractions* and *Braxton Hicks contractions*. An interpreter can choose a familiar-looking term, hear it and turn the card over to check its meaning. Later, a medication-name marking exercise asks the learner to pick relevant words out of a passage. The shift is from reviewing one term to noticing it among others.
+The first of 13 dialog cards shows a diagram, the words *Amniotic Fluid*, a speaker button and a **Turn** button. I put those cues on one card so learners can decide what they need in the moment. An interpreter who recognizes the term on paper can listen to it. Someone who knows the sound can connect it to the spelling and the image. Turning the card reveals the definition.
+
+![OB-GYN dialog card showing the amniotic fluid illustration, audio control, term and Turn button](../assets/ob-gyn.jpg)
+
+The translation exercise returns to *amniotic fluid*, then asks for terms such as *cervix* and *back labor* in the interpreter’s working languages. The English cue stays the same while the demand changes: the learner now has to produce the words they would use. One card and one translation prompt give a busy adult a meaningful unit of practice.
 
 ### Gastroenterology
 
