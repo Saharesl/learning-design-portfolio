@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 440" role="img" aria-labelledby="title desc">
+<title id="title">From the canal to the consultation</title><desc id="desc">An original two-panel illustration. Speech bubbles over canal houses represent a conversation between friends. A hospital doorway and an MRI scanner represent hearing clinical vocabulary in context.</desc>
+<defs>
+<pattern id="stars" width="93" height="67" patternUnits="userSpaceOnUse"><circle cx="16" cy="22" r="1.5" fill="#f7dd97"/><circle cx="67" cy="47" r="1" fill="#e7e1cc"/></pattern>
+<g id="window" fill="#f3cb76"><rect width="7" height="14"/><rect x="12" width="7" height="14"/></g>
+</defs>
+<rect width="900" height="440" rx="14" fill="#f7f2e6"/>
+<svg x="12" y="12" width="432" height="300" viewBox="0 0 432 300">
+<rect width="432" height="300" fill="#152f47"/><rect width="432" height="177" fill="url(#stars)"/>
+<circle cx="61" cy="65" r="29" fill="#f4cd75"/>
+<path fill="#456777" d="M0 176v-55l30-32 34 32v32h10v-45l28-34 27 34v50h12v-29l30-27 28 27v48z"/>
+<path fill="#233d50" d="M0 191v-43h30v-21l19-17 20 17v42h14v-39l25-28 26 28v49h14v-32h40v45z"/>
+<g><use xlink:href="#window" x="41" y="138"/><use xlink:href="#window" x="98" y="140"/><use xlink:href="#window" x="94" y="109"/></g>
+<path d="M0 191h432v109H0z" fill="#2b6572"/>
+<g fill="none" stroke-linecap="round"><path d="M0 222c65-15 92 12 150-1s87-7 127-4m-222 32c52-14 75 7 126-4m-59 30c78-12 112 6 183-5" stroke="#78aaaa" stroke-width="3"/><path d="M26 210h48m-34 7h22m201 36h48" stroke="#eec578" stroke-width="3"/></g>
+<path d="M171 193q100-98 219-2v19q-115-99-219 1z" fill="#e6bd81"/><path d="M168 190q109-98 225 0" fill="none" stroke="#132f43" stroke-width="4"/>
+<path d="M203 55h83a12 12 0 0 1 12 12v28a12 12 0 0 1-12 12h-30l-18 17 3-17h-38a12 12 0 0 1-12-12V67a12 12 0 0 1 12-12z" fill="#faf3df"/>
+<path d="M305 89h61a11 11 0 0 1 11 11v21a11 11 0 0 1-11 11h-16l3 12-17-12h-31a11 11 0 0 1-11-11v-21a11 11 0 0 1 11-11z" fill="#8fc6bc"/>
+<g fill="#2e5661"><circle cx="222" cy="81" r="4"/><circle cx="244" cy="81" r="4"/><circle cx="266" cy="81" r="4"/></g>
+</svg>
+<svg x="456" y="12" width="432" height="300" viewBox="0 0 432 300">
+<rect width="432" height="300" fill="#d4e5df"/><path fill="#afcdc7" d="M0 213h432v87H0z"/><path d="M0 299l138-86m294 86-101-86m-120 86 12-86" fill="none" stroke="#99bdb9" stroke-width="2"/>
+<rect x="29" y="52" width="112" height="165" rx="2" fill="#48818a"/><rect x="37" y="60" width="96" height="157" fill="#f5f1df"/><rect x="51" y="76" width="66" height="62" rx="3" fill="#a9cecd"/><path d="M79 87h12v14h14v12H91v14H79v-14H65v-12h14z" fill="#3c737d"/><rect x="109" y="163" width="14" height="5" rx="2" fill="#52787c"/>
+<path d="M200 220v-78a94 94 0 0 1 188 0v78z" fill="#71979b"/><path d="M184 217v-79a94 94 0 0 1 188 0v79z" fill="#f9f5e8"/>
+<circle cx="278" cy="139" r="63" fill="#82afb0"/><circle cx="278" cy="139" r="49" fill="#284c60"/><circle cx="283" cy="142" r="37" fill="#183546"/>
+<path d="M257 163h46l45 68H225z" fill="#9ecaca"/><path d="M200 221h148v11H200z" fill="#f7f3df"/><path d="M212 232h123v12H212z" fill="#668f97"/><path d="M245 244h45v21h-45z" fill="#426775"/>
+<g fill="#80b8ad"><circle cx="351" cy="180" r="3"/><circle cx="351" cy="189" r="3"/></g>
+</svg>
+<g font-family="Georgia,serif" font-size="32" fill="#183748"><text x="30" y="360">Beside the canal</text><text x="476" y="360">Inside the hospital</text></g>
+<g font-family="Arial,sans-serif" font-size="19" fill="#39555e"><text x="30" y="396">Listen for a concern between friends.</text><text x="476" y="396">Recognize the terms a clinician uses.</text></g>
+</svg>
