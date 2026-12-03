@@ -4,9 +4,9 @@ I design learning for adults who bring experience to a course and have limited t
 
 ## Featured case study · Neurology
 
-[![Canal conversation and hospital consultation, illustrated side by side](assets/neurology-storyboard.svg)](case-studies/neurology.md)
+[![Nietzsche and Van Gogh greeting one another beside a canal in the course film](assets/neurology-opening.jpg)](https://saharesl.github.io/learning-design-portfolio/assets/neurology-opening.mp4)
 
-*Original portfolio illustration of the two settings in the neurology films.*
+[Watch Nietzsche and Van Gogh meet · 24-second course excerpt](https://saharesl.github.io/learning-design-portfolio/assets/neurology-opening.mp4)
 
 
 An imagined meeting between Nietzsche and Van Gogh leads into a hospital consultation. See how art, dialogue, memory cards and translation give interpreters four ways to work with unfamiliar language. [Explore the neurology walkthrough](case-studies/neurology.md)
