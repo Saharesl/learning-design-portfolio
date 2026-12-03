@@ -1,10 +1,10 @@
-# Neurology through art and dialogue
+# What brings Nietzsche and Van Gogh to a neurology course?
 
-![Canal conversation and hospital consultation, illustrated side by side](../assets/neurology-storyboard.svg)
+[![Nietzsche and Van Gogh greeting one another beside a canal in the course film](../assets/neurology-opening.jpg)](https://saharesl.github.io/learning-design-portfolio/assets/neurology-opening.mp4)
 
-*Original portfolio illustration of the two settings in the neurology films.*
+[Watch Nietzsche and Van Gogh meet · 24-second course excerpt](https://saharesl.github.io/learning-design-portfolio/assets/neurology-opening.mp4)
 
-What might make an interpreter curious enough to spend a break practising neurology? I opened the course with an imagined encounter between Nietzsche and Van Gogh. In the first film, two friends talk beside a canal. In the second, the conversation moves into a hospital with Dr. Parkinson. The change of setting gives the learner a reason to listen for different language: how someone describes a concern to a friend, and how a clinician talks about investigating it.
+“Hello dear friend. How have you been recently?” I gave that ordinary greeting to an unlikely pair: the philosopher Friedrich Nietzsche and the painter Vincent van Gogh. I wanted a busy interpreter to wonder what one would say to the other. By the time the conversation turns to health, the learner already has someone to listen to and a reason to follow the exchange. In the first film, two friends talk beside a canal. In the second, the conversation moves into a hospital with Dr. Parkinson. The change of setting gives the learner a reason to listen for different language: how someone describes a concern to a friend, and how a clinician talks about investigating it.
 
 | Explore | Listen in context | Recall | Interpret |
 | --- | --- | --- | --- |
