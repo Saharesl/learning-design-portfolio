@@ -1,6 +1,24 @@
 # Sahar Eslami | Learning design portfolio
 
-I design learning for adults who bring experience to a course and have limited time to spend in it. For Voyce, I designed medical terminology practice for 4,000 contract interpreters. A learner can listen to a term, explore it in an image and try using it in their working language.
+[Open the portfolio start page](https://saharesl.github.io/learning-design-portfolio/)
+
+## Medical terminology between assignments
+
+I designed the Voyce specialty series for 4,000 contract interpreters who had limited time for training. They already knew how to move between languages. The challenge was what to do when an unfamiliar medical term came up in a consultation. That moment shaped both the content and the length of the activities.
+
+### Learning objective
+
+My objective was for interpreters to recognize a term when they heard it, understand what it meant in context, and produce an appropriate equivalent in their working language. I wanted even a short visit to give them practice with one of those decisions.
+
+### How adult education shaped the design
+
+**Start with experience.** In cardiology, an interpreter might recognize Lipitor before they recognize atorvastatin. Matching the names gives them a starting point. The translation exercise then asks them to supply the wording they would use on an assignment.
+
+**Give learners control.** An OB-GYN card lets the learner look at an illustration, listen to a term, or turn the card to check its meaning. Someone who knows the spelling but hesitates over the sound can go straight to the audio and finish that piece of practice between assignments.
+
+**Give curiosity a job.** I cast Nietzsche and Van Gogh as friends in the neurology film. “How have you been recently?” is a familiar question from an unexpected pair. It invites the learner to follow the exchange before the language shifts from a friend’s concern to a clinician’s questions.
+
+**Bring a word back with a different cue.** In pediatrics, learners can explore the measles card, pick the word out of a story, then choose it from a definition and check their answer. Each encounter asks for a little more independence.
 
 ## Featured case study · Neurology
 
