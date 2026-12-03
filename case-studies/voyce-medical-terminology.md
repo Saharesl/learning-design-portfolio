@@ -1,8 +1,20 @@
 # Voyce medical terminology modules
 
-My focus was the learning strategy and design for a collection of 92 module files across nine specialty folders. The pediatric sequence illustrates a design question that runs through terminology training. Once learners have encountered a term, what can they do with it?
+I designed this series for 4,000 contract interpreters with limited time for training. They brought experience working across languages, but a new medical specialty could still bring unfamiliar vocabulary. My design question was simple: if an interpreter has time for one exercise, what useful thing can they do with a term before they leave?
 
-## A walkthrough of the pediatric sequence
+I wanted the invitation to feel playful and the practice to be purposeful. A learner might open a picture card, listen to a term, solve a clue or try a translation in their working language. The terminology is inside the activity from the first move. A crossword gives someone a reason to recall a word. A translation prompt gives them a reason to ask whether they could use it on an assignment.
+
+## Adult education principles in the design
+
+- **Relevance and prior experience.** Interpreters already know how to make decisions across languages. Asking them to supply a term in their own working language gives that expertise a place in the course.
+- **Choice and pacing.** A hotspot lets someone go straight to an unfamiliar term. A card can be turned over and revisited. Each action has a clear stopping point for a learner fitting practice around work.
+- **Multiple ways to practise.** Pictures can show where a term belongs. Audio lets learners hear a word they may have seen only in print. A written prompt asks them to retrieve it. The same learner can use all three for different purposes.
+- **Low-stakes practice and feedback.** Matching, marking and checking an answer make a first attempt easy. The learner gets information about a specific choice before moving on.
+
+## Pediatrics · Follow one term through three activities
+
+Consider *measles*. First the learner can choose its card, then find the word in a passage, then select it when only a description is supplied. Each time the term returns, the learner has a different job.
+
 
 ### Explore a term
 
@@ -21,5 +33,47 @@ The story video includes two word-marking exercises. This close-up shows the sec
 ![First multiple-choice question with Measles selected from four terms](../assets/check.jpg)
 
 The first of four questions changes the cue. The learner reads a description and chooses which term it fits. Here the learner has selected an answer and can use **Check** for feedback.
+
+## How the design changes by specialty
+
+### Cardiology
+
+The medication exercise asks learners to pair generic and brand names, including atorvastatin calcium and Lipitor. Dragging a name into place makes the two-name problem concrete. An interpreter who already knows one name has a starting point for learning the other.
+
+### Obstetrics and gynecology
+
+Audio-supported dialog cards introduce terms such as *contractions* and *Braxton Hicks contractions*. An interpreter can choose a familiar-looking term, hear it and turn the card over to check its meaning. Later, a medication-name marking exercise asks the learner to pick relevant words out of a passage. The shift is from reviewing one term to noticing it among others.
+
+### Gastroenterology
+
+An interview video and a memory game offer different routes into digestive terminology. In the game, descriptions distinguish parts of the colon by location. Finding a pair requires attention to the detail that distinguishes one term from another. The translation activity then asks learners to draw on their own language knowledge.
+
+### Hematology
+
+One crossword clue gives “complete blood count” and asks for *CBC*. Another asks learners to retrieve *hemoglobin* from a description. The puzzle gives a small, finishable purpose to each recall attempt while practising two kinds of vocabulary an interpreter encounters: full terms and abbreviations.
+
+### Mental health
+
+Dialog cards pair terms such as *panic attack* and *insomnia* with audio and written explanations. A learner can try explaining a familiar term in their own words, turn the card and listen again. The card format leaves the learner in control of which terms deserve more time.
+
+### Neurology
+
+A memory activity includes *migraine*, *seizure* and *stroke*, with audio available alongside the card material. Looking for a match gives the learner a reason to return to a term several times. A later translation prompt changes the task from recognizing a match to supplying language an interpreter could use.
+
+### Orthopedics
+
+A drag-and-drop exercise includes labels such as *ankle*, *collarbone* and *cervical spine*. Choosing and placing a label asks for a concrete decision about anatomy. Learners can use their existing knowledge of the body to approach less familiar clinical vocabulary.
+
+### Endocrinology
+
+A matching game uses descriptions of glucose, a blood glucose meter and different forms of diabetes. The familiar game format gives learners a reason to attend to distinctions among a substance, a device and a condition. A translation activity lets them carry those distinctions into their working language.
+
+### Pulmonology
+
+A fill-in-the-blanks activity draws attention to the suffix *-itis*. This gives an interpreter a reusable part of a word to look for the next time an unfamiliar term comes up. The exercise asks the learner to apply that pattern immediately.
+
+### Urology
+
+Learners encounter terms such as *cystitis* and *cystoscopy* in drag-and-drop practice. A subsequent prompt asks them to translate those terms into each language they interpret. Here the practical purpose of the earlier exercise becomes explicit: recognizing a label is one step toward being able to supply it in another language.
 
 [Back to the portfolio](../README.md)
