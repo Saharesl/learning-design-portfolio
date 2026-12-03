@@ -15,6 +15,22 @@ The course overview opens with a question an adult learner brings to any trainin
 - **Multiple ways to practise.** Pictures can show where a term belongs. Audio lets learners hear a word they may have seen only in print. A written prompt asks them to retrieve it. The same learner can use all three for different purposes.
 - **Low-stakes practice and feedback.** Matching, marking and checking an answer make a first attempt easy. The learner gets information about a specific choice before moving on.
 
+## Specialty directory
+
+| Specialty | Inside the course |
+| --- | --- |
+| [Cardiology](#cardiology) | Match brand and generic medication names, then translate them. |
+| [Endocrinology](#endocrinology) | Distinguish a substance, a device and a condition in a matching game. |
+| [Gastroenterology](#gastroenterology) | Connect an interview with a memory game about digestive anatomy. |
+| [Hematology](#hematology) | Retrieve a term or abbreviation from a crossword clue. |
+| [Mental health](#mental-health) | Hear a term, turn its card and compare it with a written explanation. |
+| [Neurology](#neurology) | Follow Nietzsche and Van Gogh into a story about symptoms and tests. |
+| [Obstetrics and gynecology](#obstetrics-and-gynecology) | Explore an illustrated audio card, then supply the term in a working language. |
+| [Orthopedics](#orthopedics) | Place anatomical labels using visual cues. |
+| [Pediatrics](#pediatrics--follow-one-term-through-three-activities) | Follow one term from an image to a story to a knowledge check. |
+| [Pulmonology](#pulmonology) | Apply a familiar word ending to respiratory terminology. |
+| [Urology](#urology) | Move from a drag-and-drop exercise to translation across working languages. |
+
 ## Pediatrics · Follow one term through three activities
 
 Consider *measles*. First the learner can choose its card, then find the word in a passage, then select it when only a description is supplied. Each time the term returns, the learner has a different job.
@@ -48,17 +64,9 @@ An interpreter might know a medication by its brand name and hear the generic na
 
 The next activity brings the same pair back with a different task. This time both English names are visible, and the interpreter enters a translation in each language they work in. Making a match offers an approachable first step. Supplying their own wording draws on professional experience and brings the exercise closer to the work.
 
-### Obstetrics and gynecology
+### Endocrinology
 
-The 43-second OB-GYN trailer previews what learners will do with the vocabulary. It introduces *lactation* and *colostrum*, shows a procedural demonstration, and poses a question about a patient who is concerned about losing a pregnancy. That last example asks learners to connect everyday language with the wording they might hear from a clinician.
-
-[Watch the OB-GYN trailer · 0:43](https://saharesl.github.io/learning-design-portfolio/ob-gyn-web.mp4)
-
-The first of 13 dialog cards shows a diagram, the words *Amniotic Fluid*, a speaker button and a **Turn** button. I put those cues on one card so learners can decide what they need in the moment. An interpreter who recognizes the term on paper can listen to it. Someone who knows the sound can connect it to the spelling and the image. Turning the card reveals the definition.
-
-![OB-GYN dialog card showing the amniotic fluid illustration, audio control, term and Turn button](../assets/ob-gyn.jpg)
-
-The translation exercise returns to *amniotic fluid*, then asks for terms such as *cervix* and *back labor* in the interpreter’s working languages. The English cue stays the same while the demand changes: the learner now has to produce the words they would use. One card and one translation prompt give a busy adult a meaningful unit of practice.
+A matching game uses descriptions of glucose, a blood glucose meter and different forms of diabetes. The familiar game format gives learners a reason to attend to distinctions among a substance, a device and a condition. A translation activity lets them carry those distinctions into their working language.
 
 ### Gastroenterology
 
@@ -80,13 +88,23 @@ Dialog cards pair terms such as *panic attack* and *insomnia* with audio and wri
 
 A memory activity includes *migraine*, *seizure* and *stroke*, with audio available alongside the card material. Looking for a match gives the learner a reason to return to a term several times. A later translation prompt changes the task from recognizing a match to supplying language an interpreter could use.
 
+[Explore the neurology case study](neurology.md)
+
+### Obstetrics and gynecology
+
+The 43-second OB-GYN trailer previews what learners will do with the vocabulary. It introduces *lactation* and *colostrum*, shows a procedural demonstration, and poses a question about a patient who is concerned about losing a pregnancy. That last example asks learners to connect everyday language with the wording they might hear from a clinician.
+
+[Watch the OB-GYN trailer · 0:43](https://saharesl.github.io/learning-design-portfolio/ob-gyn-web.mp4)
+
+The first of 13 dialog cards shows a diagram, the words *Amniotic Fluid*, a speaker button and a **Turn** button. I put those cues on one card so learners can decide what they need in the moment. An interpreter who recognizes the term on paper can listen to it. Someone who knows the sound can connect it to the spelling and the image. Turning the card reveals the definition.
+
+![OB-GYN dialog card showing the amniotic fluid illustration, audio control, term and Turn button](../assets/ob-gyn.jpg)
+
+The translation exercise returns to *amniotic fluid*, then asks for terms such as *cervix* and *back labor* in the interpreter’s working languages. The English cue stays the same while the demand changes: the learner now has to produce the words they would use. One card and one translation prompt give a busy adult a meaningful unit of practice.
+
 ### Orthopedics
 
 A drag-and-drop exercise includes labels such as *ankle*, *collarbone* and *cervical spine*. Choosing and placing a label asks for a concrete decision about anatomy. Learners can use their existing knowledge of the body to approach less familiar clinical vocabulary.
-
-### Endocrinology
-
-A matching game uses descriptions of glucose, a blood glucose meter and different forms of diabetes. The familiar game format gives learners a reason to attend to distinctions among a substance, a device and a condition. A translation activity lets them carry those distinctions into their working language.
 
 ### Pulmonology
 
