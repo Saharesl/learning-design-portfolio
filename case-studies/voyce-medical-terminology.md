@@ -86,9 +86,9 @@ Dialog cards pair terms such as *panic attack* and *insomnia* with audio and wri
 
 ### Neurology
 
-![Canal conversation and hospital consultation, illustrated side by side](../assets/neurology-storyboard.svg)
+[![Nietzsche and Van Gogh greeting one another beside a canal in the course film](../assets/neurology-opening.jpg)](https://saharesl.github.io/learning-design-portfolio/assets/neurology-opening.mp4)
 
-*Original portfolio illustration of the two settings in the neurology films.*
+[Watch Nietzsche and Van Gogh meet · 24-second course excerpt](https://saharesl.github.io/learning-design-portfolio/assets/neurology-opening.mp4)
 
 A memory activity includes *migraine*, *seizure* and *stroke*, with audio available alongside the card material. Looking for a match gives the learner a reason to return to a term several times. A later translation prompt changes the task from recognizing a match to supplying language an interpreter could use.
 
