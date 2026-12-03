@@ -2,9 +2,9 @@
 
 [Open the portfolio start page](https://saharesl.github.io/learning-design-portfolio/)
 
-## Medical terminology between assignments
+## Designing for the minutes between interpreting assignments
 
-I designed the Voyce specialty series for 4,000 contract interpreters who had limited time for training. They already knew how to move between languages. The challenge was what to do when an unfamiliar medical term came up in a consultation. That moment shaped both the content and the length of the activities.
+I started with a question about the 4,000 contract interpreters I was designing for. If someone had time for just one exercise before their next assignment, what would make it worth doing? I put the terminology inside the activity itself. A learner can choose an unfamiliar term, hear it in a conversation, then try saying it in their working language. A story or a puzzle gives them a reason to begin. Their own interpreting experience gives them something to bring to the answer.
 
 ### Learning objective
 
