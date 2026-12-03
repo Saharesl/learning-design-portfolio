@@ -6,6 +6,8 @@ I wanted the invitation to feel playful and the practice to be purposeful. A lea
 
 The course overview opens with a question an adult learner brings to any training: what will I use this for? In under two minutes, the trailer introduces medical terminology in the context of interpreting work and previews practical live sessions. It gives contractors a sense of the wider course before they choose a specialty to practise.
 
+[Watch the course overview · 1:53](https://saharesl.github.io/learning-design-portfolio/course-overview.mp4)
+
 ## Adult education principles in the design
 
 - **Relevance and prior experience.** Interpreters already know how to make decisions across languages. Asking them to supply a term in their own working language gives that expertise a place in the course.
@@ -50,6 +52,8 @@ The next activity brings the same pair back with a different task. This time bot
 
 The 43-second OB-GYN trailer previews what learners will do with the vocabulary. It introduces *lactation* and *colostrum*, shows a procedural demonstration, and poses a question about a patient who is concerned about losing a pregnancy. That last example asks learners to connect everyday language with the wording they might hear from a clinician.
 
+[Watch the OB-GYN trailer · 0:43](https://saharesl.github.io/learning-design-portfolio/ob-gyn-web.mp4)
+
 The first of 13 dialog cards shows a diagram, the words *Amniotic Fluid*, a speaker button and a **Turn** button. I put those cues on one card so learners can decide what they need in the moment. An interpreter who recognizes the term on paper can listen to it. Someone who knows the sound can connect it to the spelling and the image. Turning the card reveals the definition.
 
 ![OB-GYN dialog card showing the amniotic fluid illustration, audio control, term and Turn button](../assets/ob-gyn.jpg)
@@ -67,6 +71,8 @@ One crossword clue gives “complete blood count” and asks for *CBC*. Another 
 ### Mental health
 
 The 23-second mental health trailer moves from named conditions to medication names and then to a pharmacy scenario. A learner sees *escitalopram* paired with *Lexapro* before seeing medication vocabulary in a conversation. That sequence makes the purpose of learning two names tangible for an interpreter who may hear either one.
+
+[Watch the mental health trailer · 0:23](https://saharesl.github.io/learning-design-portfolio/mental-health.mp4)
 
 Dialog cards pair terms such as *panic attack* and *insomnia* with audio and written explanations. A learner can try explaining a familiar term in their own words, turn the card and listen again. The card format leaves the learner in control of which terms deserve more time.
 
