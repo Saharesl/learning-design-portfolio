@@ -4,6 +4,10 @@ I design learning for adults who bring experience to a course and have limited t
 
 ## Featured case study · Neurology
 
+[![Canal conversation and hospital consultation, illustrated side by side](assets/neurology-storyboard.svg)](case-studies/neurology.md)
+
+*Original portfolio illustration of the two settings in the neurology films.*
+
 
 An imagined meeting between Nietzsche and Van Gogh leads into a hospital consultation. See how art, dialogue, memory cards and translation give interpreters four ways to work with unfamiliar language. [Explore the neurology walkthrough](case-studies/neurology.md)
 
