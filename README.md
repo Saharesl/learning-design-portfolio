@@ -2,6 +2,10 @@
 
 [Open the portfolio start page](https://saharesl.github.io/learning-design-portfolio/)
 
+## Policy training for long-term care
+
+I independently designed, developed and delivered ten training initiatives, ranging from five-minute checklists to 45-minute in-person courses. The falls prevention case study shows how the same policy led to two different learning paths. [Explore the long-term care project](https://saharesl.github.io/learning-design-portfolio/long-term-care/)
+
 ## Designing for the minutes between interpreting assignments
 
 I started with a question about the 4,000 contract interpreters I was designing for. If someone had time for just one exercise before their next assignment, what would make it worth doing? I put the terminology inside the activity itself. A learner can choose an unfamiliar term, hear it in a conversation, then try saying it in their working language. A story or a puzzle gives them a reason to begin. Their own interpreting experience gives them something to bring to the answer.
