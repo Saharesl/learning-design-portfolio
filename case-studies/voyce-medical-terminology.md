@@ -4,6 +4,8 @@ I designed this series for 4,000 contract interpreters with limited time for tra
 
 I wanted the invitation to feel playful and the practice to be purposeful. A learner might open a picture card, listen to a term, solve a clue or try a translation in their working language. The terminology is inside the activity from the first move. A crossword gives someone a reason to recall a word. A translation prompt gives them a reason to ask whether they could use it on an assignment.
 
+The course overview opens with a question an adult learner brings to any training: what will I use this for? In under two minutes, the trailer introduces medical terminology in the context of interpreting work and previews practical live sessions. It gives contractors a sense of the wider course before they choose a specialty to practise.
+
 ## Adult education principles in the design
 
 - **Relevance and prior experience.** Interpreters already know how to make decisions across languages. Asking them to supply a term in their own working language gives that expertise a place in the course.
@@ -46,6 +48,8 @@ The next activity brings the same pair back with a different task. This time bot
 
 ### Obstetrics and gynecology
 
+The 43-second OB-GYN trailer previews what learners will do with the vocabulary. It introduces *lactation* and *colostrum*, shows a procedural demonstration, and poses a question about a patient who is concerned about losing a pregnancy. That last example asks learners to connect everyday language with the wording they might hear from a clinician.
+
 The first of 13 dialog cards shows a diagram, the words *Amniotic Fluid*, a speaker button and a **Turn** button. I put those cues on one card so learners can decide what they need in the moment. An interpreter who recognizes the term on paper can listen to it. Someone who knows the sound can connect it to the spelling and the image. Turning the card reveals the definition.
 
 ![OB-GYN dialog card showing the amniotic fluid illustration, audio control, term and Turn button](../assets/ob-gyn.jpg)
@@ -61,6 +65,8 @@ An interview video and a memory game offer different routes into digestive termi
 One crossword clue gives “complete blood count” and asks for *CBC*. Another asks learners to retrieve *hemoglobin* from a description. The puzzle gives a small, finishable purpose to each recall attempt while practising two kinds of vocabulary an interpreter encounters: full terms and abbreviations.
 
 ### Mental health
+
+The 23-second mental health trailer moves from named conditions to medication names and then to a pharmacy scenario. A learner sees *escitalopram* paired with *Lexapro* before seeing medication vocabulary in a conversation. That sequence makes the purpose of learning two names tangible for an interpreter who may hear either one.
 
 Dialog cards pair terms such as *panic attack* and *insomnia* with audio and written explanations. A learner can try explaining a familiar term in their own words, turn the card and listen again. The card format leaves the learner in control of which terms deserve more time.
 
