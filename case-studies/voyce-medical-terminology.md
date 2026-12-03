@@ -86,6 +86,10 @@ Dialog cards pair terms such as *panic attack* and *insomnia* with audio and wri
 
 ### Neurology
 
+![Canal conversation and hospital consultation, illustrated side by side](../assets/neurology-storyboard.svg)
+
+*Original portfolio illustration of the two settings in the neurology films.*
+
 A memory activity includes *migraine*, *seizure* and *stroke*, with audio available alongside the card material. Looking for a match gives the learner a reason to return to a term several times. A later translation prompt changes the task from recognizing a match to supplying language an interpreter could use.
 
 [Explore the neurology case study](neurology.md)
