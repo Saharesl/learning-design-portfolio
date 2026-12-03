@@ -1,5 +1,9 @@
 # Neurology through art and dialogue
 
+![Canal conversation and hospital consultation, illustrated side by side](../assets/neurology-storyboard.svg)
+
+*Original portfolio illustration of the two settings in the neurology films.*
+
 What might make an interpreter curious enough to spend a break practising neurology? I opened the course with an imagined encounter between Nietzsche and Van Gogh. In the first film, two friends talk beside a canal. In the second, the conversation moves into a hospital with Dr. Parkinson. The change of setting gives the learner a reason to listen for different language: how someone describes a concern to a friend, and how a clinician talks about investigating it.
 
 | Explore | Listen in context | Recall | Interpret |
