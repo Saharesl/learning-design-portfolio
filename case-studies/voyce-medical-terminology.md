@@ -33,6 +33,10 @@ The course overview opens with a question an adult learner brings to any trainin
 
 ## Pediatrics · Follow one term through three activities
 
+[![Preview of a pediatrics course activity](../assets/courses/pediatrics.jpg)](https://saharesl.github.io/learning-design-portfolio/activities/pediatrics/)
+
+[Open all 3 pediatrics activities](https://saharesl.github.io/learning-design-portfolio/activities/pediatrics/)
+
 Consider *measles*. First the learner can choose its card, then find the word in a passage, then select it when only a description is supplied. Each time the term returns, the learner has a different job.
 
 
@@ -58,6 +62,10 @@ The first of four questions changes the cue. The learner reads a description and
 
 ### Cardiology
 
+[![Preview of a cardiology course activity](../assets/courses/cardiology.jpg)](https://saharesl.github.io/learning-design-portfolio/activities/cardiology/)
+
+[Open all 15 cardiology activities](https://saharesl.github.io/learning-design-portfolio/activities/cardiology/)
+
 An interpreter might know a medication by its brand name and hear the generic name on an assignment. I used that moment of recognition as the starting point for practice. The learner sees *atorvastatin calcium* and chooses *Lipitor* from a word bank. Someone who already knows the pair can move on. Someone who hesitates has a specific name to revisit after checking their answers.
 
 ![Cardiology exercise with generic medication names on the left, draggable answers on the right and a Check button below](../assets/cardiology.jpg)
@@ -66,17 +74,33 @@ The next activity brings the same pair back with a different task. This time bot
 
 ### Endocrinology
 
+[![Preview of a endocrinology course activity](../assets/courses/endocrinology.jpg)](https://saharesl.github.io/learning-design-portfolio/activities/endocrinology/)
+
+[Open all 8 endocrinology activities](https://saharesl.github.io/learning-design-portfolio/activities/endocrinology/)
+
 A matching game uses descriptions of glucose, a blood glucose meter and different forms of diabetes. The familiar game format gives learners a reason to attend to distinctions among a substance, a device and a condition. A translation activity lets them carry those distinctions into their working language.
 
 ### Gastroenterology
+
+[![Preview of a gastroenterology course activity](../assets/courses/gastroenterology.jpg)](https://saharesl.github.io/learning-design-portfolio/activities/gastroenterology/)
+
+[Open all 8 gastroenterology activities](https://saharesl.github.io/learning-design-portfolio/activities/gastroenterology/)
 
 An interview video and a memory game offer different routes into digestive terminology. In the game, descriptions distinguish parts of the colon by location. Finding a pair requires attention to the detail that distinguishes one term from another. The translation activity then asks learners to draw on their own language knowledge.
 
 ### Hematology
 
+[![Preview of a hematology course activity](../assets/courses/hematology.jpg)](https://saharesl.github.io/learning-design-portfolio/activities/hematology/)
+
+[Open all 8 hematology activities](https://saharesl.github.io/learning-design-portfolio/activities/hematology/)
+
 One crossword clue gives “complete blood count” and asks for *CBC*. Another asks learners to retrieve *hemoglobin* from a description. The puzzle gives a small, finishable purpose to each recall attempt while practising two kinds of vocabulary an interpreter encounters: full terms and abbreviations.
 
 ### Mental health
+
+[![Preview of a mental health course activity](../assets/courses/mental-health.jpg)](https://saharesl.github.io/learning-design-portfolio/activities/mental-health/)
+
+[Open the mental health activity](https://saharesl.github.io/learning-design-portfolio/activities/mental-health/)
 
 The 23-second mental health trailer moves from named conditions to medication names and then to a pharmacy scenario. A learner sees *escitalopram* paired with *Lexapro* before seeing medication vocabulary in a conversation. That sequence makes the purpose of learning two names tangible for an interpreter who may hear either one.
 
@@ -85,6 +109,10 @@ The 23-second mental health trailer moves from named conditions to medication na
 Dialog cards pair terms such as *panic attack* and *insomnia* with audio and written explanations. A learner can try explaining a familiar term in their own words, turn the card and listen again. The card format leaves the learner in control of which terms deserve more time.
 
 ### Neurology
+
+[![Preview of a neurology course activity](../assets/courses/neurology.jpg)](https://saharesl.github.io/learning-design-portfolio/activities/neurology/)
+
+[Open all 8 neurology activities](https://saharesl.github.io/learning-design-portfolio/activities/neurology/)
 
 [![Nietzsche and Van Gogh greeting one another beside a canal in the course film](../assets/neurology-opening.jpg)](https://saharesl.github.io/learning-design-portfolio/assets/neurology-opening.mp4)
 
@@ -95,6 +123,10 @@ A memory activity includes *migraine*, *seizure* and *stroke*, with audio availa
 [Explore the neurology case study](neurology.md)
 
 ### Obstetrics and gynecology
+
+[![Preview of a obstetrics and gynecology course activity](../assets/courses/obstetrics-and-gynecology.jpg)](https://saharesl.github.io/learning-design-portfolio/activities/obstetrics-and-gynecology/)
+
+[Open all 10 obstetrics and gynecology activities](https://saharesl.github.io/learning-design-portfolio/activities/obstetrics-and-gynecology/)
 
 The 43-second OB-GYN trailer previews what learners will do with the vocabulary. It introduces *lactation* and *colostrum*, shows a procedural demonstration, and poses a question about a patient who is concerned about losing a pregnancy. That last example asks learners to connect everyday language with the wording they might hear from a clinician.
 
@@ -108,13 +140,25 @@ The translation exercise returns to *amniotic fluid*, then asks for terms such a
 
 ### Orthopedics
 
+[![Preview of a orthopedics course activity](../assets/courses/orthopedics.jpg)](https://saharesl.github.io/learning-design-portfolio/activities/orthopedics/)
+
+[Open all 9 orthopedics activities](https://saharesl.github.io/learning-design-portfolio/activities/orthopedics/)
+
 A drag-and-drop exercise includes labels such as *ankle*, *collarbone* and *cervical spine*. Choosing and placing a label asks for a concrete decision about anatomy. Learners can use their existing knowledge of the body to approach less familiar clinical vocabulary.
 
 ### Pulmonology
 
+[![Preview of a pulmonology course activity](../assets/courses/pulmonology.jpg)](https://saharesl.github.io/learning-design-portfolio/activities/pulmonology/)
+
+[Open all 10 pulmonology activities](https://saharesl.github.io/learning-design-portfolio/activities/pulmonology/)
+
 A fill-in-the-blanks activity draws attention to the suffix *-itis*. This gives an interpreter a reusable part of a word to look for the next time an unfamiliar term comes up. The exercise asks the learner to apply that pattern immediately.
 
 ### Urology
+
+[![Preview of a urology course activity](../assets/courses/urology.jpg)](https://saharesl.github.io/learning-design-portfolio/activities/urology/)
+
+[Open all 12 urology activities](https://saharesl.github.io/learning-design-portfolio/activities/urology/)
 
 Learners encounter terms such as *cystitis* and *cystoscopy* in drag-and-drop practice. A subsequent prompt asks them to translate those terms into each language they interpret. Here the practical purpose of the earlier exercise becomes explicit: recognizing a label is one step toward being able to supply it in another language.
 

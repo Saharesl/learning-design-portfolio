@@ -35,17 +35,17 @@ An imagined meeting between Nietzsche and Van Gogh leads into a hospital consult
 
 | Specialty | Inside the course |
 | --- | --- |
-| [Cardiology](case-studies/voyce-medical-terminology.md#cardiology) | Match brand and generic medication names, then translate them. |
-| [Endocrinology](case-studies/voyce-medical-terminology.md#endocrinology) | Distinguish a substance, a device and a condition in a matching game. |
-| [Gastroenterology](case-studies/voyce-medical-terminology.md#gastroenterology) | Connect an interview with a memory game about digestive anatomy. |
-| [Hematology](case-studies/voyce-medical-terminology.md#hematology) | Retrieve a term or abbreviation from a crossword clue. |
-| [Mental health](case-studies/voyce-medical-terminology.md#mental-health) | Hear a term, turn its card and compare it with a written explanation. |
-| [Neurology](case-studies/neurology.md) | Follow Nietzsche and Van Gogh into a story about symptoms and tests. |
-| [Obstetrics and gynecology](case-studies/voyce-medical-terminology.md#obstetrics-and-gynecology) | Explore an illustrated audio card, then supply the term in a working language. |
-| [Orthopedics](case-studies/voyce-medical-terminology.md#orthopedics) | Place anatomical labels using visual cues. |
-| [Pediatrics](case-studies/voyce-medical-terminology.md#pediatrics--follow-one-term-through-three-activities) | Follow one term from an image to a story to a knowledge check. |
-| [Pulmonology](case-studies/voyce-medical-terminology.md#pulmonology) | Apply a familiar word ending to respiratory terminology. |
-| [Urology](case-studies/voyce-medical-terminology.md#urology) | Move from a drag-and-drop exercise to translation across working languages. |
+| [Cardiology](https://saharesl.github.io/learning-design-portfolio/activities/cardiology/) | Match brand and generic medication names, then translate them. |
+| [Endocrinology](https://saharesl.github.io/learning-design-portfolio/activities/endocrinology/) | Distinguish a substance, a device and a condition in a matching game. |
+| [Gastroenterology](https://saharesl.github.io/learning-design-portfolio/activities/gastroenterology/) | Connect an interview with a memory game about digestive anatomy. |
+| [Hematology](https://saharesl.github.io/learning-design-portfolio/activities/hematology/) | Retrieve a term or abbreviation from a crossword clue. |
+| [Mental health](https://saharesl.github.io/learning-design-portfolio/activities/mental-health/) | Hear a term, turn its card and compare it with a written explanation. |
+| [Neurology](https://saharesl.github.io/learning-design-portfolio/activities/neurology/) | Follow Nietzsche and Van Gogh into a story about symptoms and tests. |
+| [Obstetrics and gynecology](https://saharesl.github.io/learning-design-portfolio/activities/obstetrics-and-gynecology/) | Explore an illustrated audio card, then supply the term in a working language. |
+| [Orthopedics](https://saharesl.github.io/learning-design-portfolio/activities/orthopedics/) | Place anatomical labels using visual cues. |
+| [Pediatrics](https://saharesl.github.io/learning-design-portfolio/activities/pediatrics/) | Follow one term from an image to a story to a knowledge check. |
+| [Pulmonology](https://saharesl.github.io/learning-design-portfolio/activities/pulmonology/) | Apply a familiar word ending to respiratory terminology. |
+| [Urology](https://saharesl.github.io/learning-design-portfolio/activities/urology/) | Move from a drag-and-drop exercise to translation across working languages. |
 
 ## Watch the trailers
 

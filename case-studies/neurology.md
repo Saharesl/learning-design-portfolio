@@ -10,6 +10,8 @@
 | --- | --- | --- | --- |
 | Choose a term in the night-sky scene. | Follow the friends’ conversation and the hospital visit. | Match a pair and hear the term again. | Supply the term in a working language. |
 
+[Try the eight original neurology activities](https://saharesl.github.io/learning-design-portfolio/activities/neurology/)
+
 ## Give the learner somewhere to start
 
 The first hotspot activity borrows the swirling sky of Van Gogh’s *The Starry Night*. A learner can choose a hotspot for a term such as *migraine* and open its video and audio. Someone who knows the written word can go straight to listening. Someone meeting it for the first time has an image and a scene to return to.
