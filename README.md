@@ -2,9 +2,9 @@
 
 [Open the portfolio start page](https://saharesl.github.io/learning-design-portfolio/)
 
-## Policy training for long-term care
+## Policy training for the whole long-term care home
 
-I independently designed, developed and delivered ten training initiatives, ranging from five-minute checklists to 45-minute in-person courses. The falls prevention case study shows how the same policy led to two different learning paths. [Explore the long-term care project](https://saharesl.github.io/learning-design-portfolio/long-term-care/)
+I independently designed, developed and delivered ten training initiatives for everyone in the home, including care and operations staff, temporary agency workers, students, volunteers, executives and board members. The formats ranged from five-minute checklists to 45-minute in-person courses. The falls prevention case study shows how the same policy led to two different learning paths. [Explore the long-term care project](https://saharesl.github.io/learning-design-portfolio/long-term-care/)
 
 ## Designing for the minutes between interpreting assignments
 
